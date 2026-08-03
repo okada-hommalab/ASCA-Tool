@@ -636,8 +636,8 @@ class RecordingApp(QMainWindow):
             return
 
         save_path    = Path(save_dir)
-        segment_path = save_path / "segment"
-        segment_path.mkdir(parents=True, exist_ok=True)
+        #segment_path = save_path / "segment"
+        #segment_path.mkdir(parents=True, exist_ok=True)
 
         y   = self._signal
         fs  = self._sample_rate
@@ -665,7 +665,7 @@ class RecordingApp(QMainWindow):
                 valid_indices.append(i)
 
         # 各セグメントを保存
-        saved = 0
+        '''saved = 0
         for j, orig_idx in enumerate(valid_indices, start=1):
             elapsed, key = self._key_log[orig_idx]
             t_adj        = elapsed + offset_sec
@@ -694,7 +694,7 @@ class RecordingApp(QMainWindow):
 
         QMessageBox.information(
             self, "完了", f"{saved} 個のセグメントを保存しました。"
-        )
+        )'''
 
     # -----------------------------------------------------------------------
     # Load Waveform

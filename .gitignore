@@ -1,3 +1,4 @@
 temp
 *.wav
 *.csv
+__pycache__/
